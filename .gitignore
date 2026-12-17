@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Private data
+backend/data/
+backend/backups/
+backend/reports/
+
+# Logs
+*.log
+
+# Testing
+coverage/
+
+# Operating system
+.DS_Store
+Thumbs.db
