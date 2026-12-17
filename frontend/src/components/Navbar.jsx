@@ -23,10 +23,10 @@ function Navbar() {
         <NavLink to="/compare">Compare</NavLink>
       </div>
 
-      <Link to="/admin/login" className="admin-link">
+      {/* <Link to="/admin/login" className="admin-link">
         <ShieldCheck size={18} />
         Admin
-      </Link>
+      </Link> */}
     </nav>
   );
 }
